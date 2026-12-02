@@ -1,0 +1,22 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "description": "Automação E2E do SauceDemo com Cypress (portfólio de QA)",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "test:smoke": "cypress run --expose grepTags=@smoke,grepFilterSpecs=true",
+    "test:regression": "cypress run --expose grepTags=@regression,grepFilterSpecs=true",
+    "test:headed": "cypress run --headed --browser chrome",
+    "cy:open": "cypress open"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@cypress/grep": "^7.0.0",
+    "cypress": "^16.5.0",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  },
+  "allowScripts": {
+    "cypress@16.5.0": true
+  }
+}
